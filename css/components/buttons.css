@@ -1,0 +1,13 @@
+.btn-icon {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  transition: all .2s ease;
+}
+.btn-icon:hover {
+  background-color: var(--wagon-opacity-50);
+  color: var(--wagon-500);
+}

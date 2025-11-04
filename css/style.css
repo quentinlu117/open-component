@@ -1,0 +1,48 @@
+/* Fonts */
+@import url("https://fonts.googleapis.com/css2?family=Open+Sans:wght@300;400;700");
+@import url("https://use.fontawesome.com/releases/v6.1.2/css/all.css");
+
+/* Components */
+/* @import url("components/name_of_component.css"); */
+@import url("components/tabs.css");
+@import url("components/header.css");
+@import url("components/avatar.css");
+@import url("components/buttons.css");
+@import url("components/sidebar.css");
+
+:root {
+  --wagon-500 : #670BFF;
+  --wagon-opacity-50: #690bff15;
+  --gray-50 : #F2F2F7;
+  --gray-500 : #a7a7ad;
+  --gray-700 : #5a5a5f;
+}
+
+
+body {
+  margin: 0;
+  margin-bottom: 100px;
+  font-family: "Open Sans", "Helvetica", "sans-serif";
+  background-color: #F2F2F7;
+}
+p, h1, h2, h3 {
+  margin: 0;
+}
+.text-center {
+  text-align: center;
+}
+.container {
+  max-width: 900px;
+  margin: 50px auto;
+}
+.flex-row {
+  display: flex;
+  flex-direction: row;
+  flex-grow: 1;
+}
+
+.main-container {
+  margin: 85px 0 0 272px;
+  padding: 40px;
+  box-sizing: border-box;
+}

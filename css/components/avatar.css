@@ -1,0 +1,13 @@
+
+.avatar {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  object-fit: cover;
+  background-color: #f2f2f7;
+  border: white 2px solid;
+  transition: all .2s ease;
+}
+.avatar:hover {
+  border: var(--wagon-500) 2px solid;
+}
